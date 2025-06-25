@@ -35,7 +35,7 @@ Follow these steps to set up the project environment.
 Clone this repository to your local machine:
 
 ```bash
-git clone <your-repo-url>
+git clone <repo-url>
 cd Flush_organized
 ```
 
