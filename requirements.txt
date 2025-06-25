@@ -7,3 +7,5 @@ scikit-learn
 tqdm
 albumentations
 segmentation-models-pytorch 
+imbalanced-learn
+seaborn 
